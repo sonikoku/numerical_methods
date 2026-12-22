@@ -17,7 +17,7 @@ def bisection(f, a, b, eps=1e-12, max_iter=200):
         if fa * fc < 0:
             b = c
         else:
-            a = с
+            a = c
             fa = fc
     return c, journal, "max_iter"
 
