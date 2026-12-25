@@ -17,13 +17,14 @@
 
 <div align="center">
 
-[тык](./01_py_script.py)
+[КОД тык](./04_py_script.py)
 
 </div>
 
+### Вывод
 
 <div align="center">
 
-![screenshot](screenshots/image.png)
+![screenshot](screenshots/image1.png)
 
 </div>
